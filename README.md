@@ -149,7 +149,7 @@ The details, with the JSON shown, are in [docs/02-how-it-works.md](docs/02-how-i
 
 ## Author
 
-**[Munir Siraj](https://tavrion.cloud)**, Software Engineering leader, Addis Ababa, Ethiopia.
+**[Munir Siraj](https://tavrion.cloud)**, Software Engineering.
 AI integration · workflow automation · Java / Spring Boot · Flutter
 🌐 [tavrion.cloud](https://tavrion.cloud)
 
