@@ -1,0 +1,107 @@
+HABESHA TECH (FICTIONAL COMPANY) - EMPLOYEE QUICK REFERENCE
+Sample data for testing only. Not a real company or a real policy.
+
+1. Working hours
+Standard working hours are Monday to Friday, 08:30 to 17:30, with a one-hour lunch break.
+Remote work is allowed up to two days per week with manager approval.
+Overtime must be approved by the manager in advance. Approved overtime is paid at 1.5 times the normal hourly rate, or taken as time off in lieu within 30 days.
+
+2. Annual leave
+Full-time employees receive 20 working days of paid annual leave per year.
+Leave must be requested at least 10 working days in advance through the HR portal.
+Up to 5 unused days may be carried over to the next year; carried-over days expire on 31 March.
+
+3. Sick leave
+Employees receive up to 10 days of paid sick leave per year.
+A medical certificate is required for absences longer than 2 consecutive days.
+
+4. Other leave
+Maternity leave: 120 calendar days of paid leave.
+Paternity leave: 10 working days of paid leave, taken within 3 months of the birth.
+Bereavement leave: 5 working days for the death of a close family member.
+Marriage leave: 3 working days of paid leave.
+Unpaid leave: up to 30 days per year, with manager and HR approval.
+
+5. Probation
+New employees have a 3-month probation period.
+The manager holds a review at the end of month 1 and month 3.
+Employees confirmed after probation become eligible for training budgets and internal job applications.
+
+6. Performance reviews and KPIs
+Every employee has 3 to 5 KPIs (Key Performance Indicators), agreed with their manager by 31 January each year.
+KPIs must be specific, measurable and linked to team goals.
+Reviews happen twice a year: a mid-year review in July and an annual review in December.
+
+Rating scale:
+5 - Outstanding: exceeded all KPIs
+4 - Exceeds expectations: met all KPIs and exceeded some
+3 - Meets expectations: met all KPIs
+2 - Needs improvement: missed one or more KPIs
+1 - Unsatisfactory: missed most KPIs
+
+Example KPIs by role:
+Software developer: on-time delivery of sprint tasks (target 90%), bugs reopened after release (below 5%), code review turnaround (within 1 working day).
+Sales officer: quarterly sales target achieved (100%), new clients per quarter (at least 5), customer satisfaction score (at least 4 out of 5).
+Customer support: tickets resolved within 24 hours (at least 85%), customer satisfaction score (at least 4.2 out of 5).
+
+An employee rated 2 or lower in the annual review is placed on a 3-month Performance Improvement Plan (PIP), with monthly check-ins with the manager and HR.
+
+7. Promotions
+Promotions are considered once a year, after the annual review, and take effect on 1 February.
+To be eligible, an employee must:
+- have at least 18 months in their current role,
+- have a rating of 4 or 5 in the last two reviews,
+- not be on a Performance Improvement Plan or under disciplinary action.
+Process: the manager nominates the employee, the department head reviews, and the promotion committee (HR plus two department heads) makes the final decision.
+A promotion comes with a salary increase of 10% to 20%.
+Employees may also apply for higher-level internal vacancies at any time after probation.
+
+Career levels:
+Level 1 - Junior
+Level 2 - Intermediate
+Level 3 - Senior
+Level 4 - Lead
+Level 5 - Manager
+
+8. Salary and benefits
+Salaries are paid on the 25th of each month. If the 25th is a weekend or public holiday, salary is paid on the previous working day.
+Annual salary review takes place in January, based on the annual performance rating.
+Annual performance bonus: rating 5 = 2 months' salary, rating 4 = 1 month's salary, rating 3 = half a month's salary, rating 2 or 1 = no bonus.
+Benefits: medical insurance for the employee, spouse and up to 3 children; transport allowance; a pension contribution as required by law.
+
+9. Training and development
+Each confirmed employee has an annual training budget of 15,000 ETB.
+Training requests are submitted through the HR portal and approved by the manager.
+An employee whose training costs more than 50,000 ETB must stay with the company for 12 months afterwards, or repay a share of the cost.
+
+10. Code of conduct
+Treat colleagues, clients and partners with respect.
+Harassment and discrimination of any kind are not tolerated.
+Conflicts of interest, such as a family member working for a supplier, must be declared to HR.
+Gifts from clients or suppliers worth more than 1,000 ETB must be declined or reported to HR.
+
+11. Disciplinary and grievance process
+Disciplinary steps: verbal warning, then written warning, then final written warning, then termination. Serious misconduct (for example theft or fraud) may lead to immediate termination.
+Employees can raise a grievance with their manager, or with HR if the manager is involved. HR responds within 10 working days.
+
+12. IT and security
+Passwords must be at least 12 characters and changed every 90 days.
+Company data must not be stored on personal devices or personal cloud accounts.
+Laptops must be locked when unattended.
+Report suspected security incidents to it-security@habeshatech.example within 1 hour.
+
+13. Expenses and travel
+Business expenses must be pre-approved by the manager and claimed within 30 days, with receipts.
+Daily travel allowance (per diem): 1,500 ETB within Ethiopia; international rates are set by HR per country.
+
+14. Resignation and notice period
+Notice period: 1 month for Levels 1 to 3, and 2 months for Levels 4 and 5.
+Resignations must be submitted in writing to the manager, with a copy to HR.
+All company equipment must be returned on or before the last working day.
+An exit interview is held with HR during the notice period.
+
+15. Contacts
+HR: hr@habeshatech.example
+IT Helpdesk: helpdesk@habeshatech.example, extension 2200
+IT Security: it-security@habeshatech.example
+Payroll: payroll@habeshatech.example
